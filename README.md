@@ -1,4 +1,4 @@
-#Path-Lock Expert for Hybrid-Thinking LLMs
+# Path-Lock Expert for Hybrid-Thinking LLMs
 
 > **Anonymous code release for double-blind review.**
 > All cluster-specific identifiers (user names, accounts, partitions, HuggingFace handles)
